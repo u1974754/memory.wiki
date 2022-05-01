@@ -1,0 +1,6 @@
+En esta práctica hemos implementado lo hecho en la anterior practica, pero utilizando el phaser.io
+Como en las anteriores, hemos creado una carpeta para el repositorio, donde hemos pegado el código dado. Desde ahí empezamos a trabajar.
+Lo primero es cambiar el estilo de las páginas. Para ello configuramos el archivo css del código a nuestro gusto. 
+Tras esto tenemos que cambiar el menú por defecto del código. Creamos un par de botones más y redireccionamos otros.
+Ahora tenemos que implementar el código Vue en phaser.io; es decir, trabajar con lo hecho en la practica 3 pero cambiando algunas cosas para compatibilizarlo con el phaser. En este caso se nos pide que, al elegir el numero de parejas que queramos, se añadan o quiten cartas en la escena. El código por defecto crea de por sí 4 cartas, eliminaremos esa parte del código y crearemos un for el cual se recorrerá hasta que llegue al tope, el cual será el número de cartas elegidas ( las cartas elegidas * 2, ya que elegimos el numero de parejas)
+Hecho esto creamos la aleatoriedad de las cartas que se crean --> vectorcartas.sort(function(){return Math.random() - 0.5}); Con esta funcion hacemos el vector donde se guardan las cartas se muestre de manera totalmente aleatoria.
